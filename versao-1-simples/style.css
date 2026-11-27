@@ -1,0 +1,13 @@
+/* Visual do site: só ajustes em cima do Bootstrap */
+body { background: #98baff; }
+.menu { background: #1747c9; }
+.faixa { background: #1747c9; color: #fff; padding: 2.5rem 0; }
+.faixa h1 { margin: 0; }
+.conteudo { max-width: 800px; }
+.btn-laranja { background: #ff8a3d; color: #fff; border: 0; }
+.btn-laranja:hover { background: #e6742a; color: #fff; }
+.opcao { display: block; background: #fff; border: 1px solid #d5dbe8; border-radius: .5rem;
+         padding: .75rem 1rem; margin-bottom: .5rem; cursor: pointer; }
+.opcao:has(input:checked) { border-color: #1747c9; background: #eaf0ff; }
+.certa { border-color: #198754; background: #e6f4ea; }
+.errada { border-color: #dc3545; background: #fdeaec; }
