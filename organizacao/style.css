@@ -1,0 +1,255 @@
+
+/* Organização e espaçamento: sem paleta ou cores personalizadas. */
+:root {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.65;
+}
+
+main {
+  flex: 1;
+  max-width: 960px;
+}
+
+.navbar-brand {
+  letter-spacing: -0.02em;
+}
+
+.nav-link {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important;
+}
+
+h1 {
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+}
+
+h2, .section-title {
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  margin-top: 1.25rem;
+  margin-bottom: .65rem;
+}
+
+p, li {
+  max-width: 78ch;
+}
+
+.intro-section {
+  padding-top: .5rem;
+  padding-bottom: 1.5rem;
+}
+
+.content-narrow {
+  max-width: 720px;
+}
+
+.info-item, .content-item {
+  padding: 1.25rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: .5rem;
+}
+
+.info-item p:last-child, .content-item p:last-child {
+  margin-bottom: 0;
+}
+
+.content-item a {
+  display: inline-block;
+  margin-top: .5rem;
+}
+
+/* Módulos do curso */
+
+details {
+  border: 1px solid var(--bs-border-color);
+  border-radius: .5rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+details summary {
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+details[open] summary {
+  margin-bottom: 1rem;
+}
+
+details form {
+  margin-top: 1.25rem;
+}
+
+dl > div {
+  margin-bottom: .75rem;
+}
+
+dt {
+  font-weight: 600;
+}
+
+dd {
+  margin-bottom: 0;
+}
+
+/* Tabelas */
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+table {
+  width: 100%;
+  margin: 1rem 0;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: .75rem;
+  border: 1px solid var(--bs-border-color);
+  vertical-align: top;
+  text-align: left;
+}
+
+/* Barra de progresso */
+
+progress {
+  width: min(100%, 220px);
+  height: 1rem;
+  vertical-align: middle;
+  margin-left: .5rem;
+}
+
+/* Formulários */
+
+fieldset {
+  border: 1px solid var(--bs-border-color);
+  border-radius: .5rem;
+  padding: 1.25rem;
+  margin: 1.25rem 0;
+}
+
+legend {
+  float: none;
+  width: auto;
+  padding: 0 .35rem;
+  font-size: 1.05rem;
+}
+
+input[type="text"] {
+  width: min(100%, 420px);
+  padding: .55rem .75rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: .375rem;
+}
+
+input[type="radio"] {
+  margin-right: .4rem;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+form button, button[type="submit"] {
+  padding: .5rem .9rem;
+  border: 1px solid var(--bs-secondary);
+  border-radius: .375rem;
+  background: transparent;
+}
+
+form button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+blockquote {
+  max-width: 780px;
+}
+
+/* Vídeos explicativos */
+
+.videos-section {
+  margin: 1.5rem 0;
+}
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.video-item {
+  min-width: 0;
+}
+
+.video-item h3 {
+  margin-top: 0;
+  margin-bottom: .75rem;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.video-container iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-item p {
+  margin-top: .75rem;
+  margin-bottom: 0;
+}
+
+/* Responsividade */
+
+@media (max-width: 767.98px) {
+  .videos-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  main.container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  th, td {
+    padding: .5rem;
+  }
+
+  .display-5 {
+    font-size: 2.15rem;
+  }
+
+  details {
+    padding: .85rem 1rem;
+  }
+
+  progress {
+    display: block;
+    margin: .5rem 0;
+  }
+}

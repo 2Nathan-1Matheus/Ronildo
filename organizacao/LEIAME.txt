@@ -1,0 +1,17 @@
+ESPORTE & VIDA  (PHP + MySQL + Bootstrap + CSS)
+
+COMO RODAR (XAMPP / WAMP / Laragon)
+1. Copie a pasta "esporte-vida" para htdocs (ou www).
+2. Inicie Apache e MySQL.
+3. Abra http://localhost/esporte-vida/instalar.php  (cria o banco e as 30 questoes).
+   Alternativa: importe database/schema.sql no phpMyAdmin.
+4. Apague o instalar.php e abra http://localhost/esporte-vida/
+5. Se o MySQL tiver senha, ajuste includes/config.php.
+
+ESTRUTURA
+index.php  curso.php  prova.php  resultados.php   -> as 4 telas
+includes/config.php   -> dados do banco
+includes/db.php       -> conexao PDO, sessao, cookie do visitante, funcoes
+style.css             -> ajustes de espacamento e organizacao visual
+Bootstrap 5.3.3       -> layout responsivo carregado por CDN
+database/schema.sql   -> tabelas + 30 questoes
