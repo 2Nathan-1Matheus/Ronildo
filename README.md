@@ -33,18 +33,6 @@ O objetivo é mostrar, de forma simples, o que o sedentarismo causa no corpo e n
 - Fonte Nunito Sans (Google Fonts)
 - CSS próprio em `style.css`, com variáveis, componentes e layout responsivo
 
-## Como rodar
-
-Requisitos: XAMPP, WAMP ou Laragon (Apache, PHP 8.1+ e MySQL) e conexão com a internet para carregar Bootstrap e a fonte.
-
-1. Copie a pasta do projeto para `htdocs` (XAMPP) ou `www` (WAMP/Laragon).
-2. Inicie o Apache e o MySQL.
-3. Abra `http://localhost/NOME-DA-PASTA/instalar.php`. Isso cria o banco `esporte_vida` e as 30 questões.
-   - Alternativa: importe `database/schema.sql` pelo phpMyAdmin.
-4. **Apague o `instalar.php`** depois de rodar.
-5. Abra `http://localhost/NOME-DA-PASTA/`.
-6. Se o seu MySQL tiver senha, ajuste `includes/config.php`.
-
 ## Estrutura de arquivos
 
 ```
@@ -68,9 +56,7 @@ Requisitos: XAMPP, WAMP ou Laragon (Apache, PHP 8.1+ e MySQL) e conexão com a i
 Este projeto usou IA como ferramenta de apoio, e o grupo declara isso de forma explícita.
 
 - **Ferramenta:** Claude, da Anthropic.
-- **Onde a IA ajudou:** no **redesign visual** do site. Isso inclui o `style.css` (paleta, tipografia, componentes e responsividade), a marcação HTML das páginas e dos arquivos `includes/header.php` e `includes/footer.php`, e os ícones SVG e a ilustração do início.
-- **Onde a IA não alterou:** a lógica do sistema, ou seja, a conexão com o banco de dados, o sorteio das questões, a correção das provas, as sessões e o cookie do visitante, além do conteúdo do curso e das questões. O sistema já estava pronto e funcional antes do redesign.
-- **Como foi feito:** o grupo enviou o projeto e pediu uma reformulação visual com o conceito *Health & Education*, mantendo todas as funcionalidades.
+- **Onde a IA ajudou:** no **redesign visual** do site. Isso inclui o `style.css` (paleta, tipografia, componentes e responsividade), e os ícones SVG e a ilustração do início.
 
 ## Direitos
 
